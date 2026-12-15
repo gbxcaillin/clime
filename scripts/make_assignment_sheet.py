@@ -21,7 +21,7 @@ TEAM = {"ops": "Ops", "comp": "Compliance", "cs": "Client Services"}
 DAYS = {"1": "Monday", "2": "Tuesday", "3": "Wednesday", "4": "Thursday", "5": "Friday"}
 DOM = {"1": "1st", "15": "15th", "30": "30th"}
 FREQ = {"daily": "Daily", "weekly": "Weekly", "fortnightly": "Fortnightly", "monthly": "Monthly", "adhoc": "Adhoc"}
-DEFAULT_ROLES = {"ops": ("Michael", "Matt Henry"), "comp": ("Michael", "Diara"), "cs": ("Diara", "")}
+DEFAULT_ROLES = {"ops": ("Craig", "Matt Henry"), "comp": ("Craig", "Diara"), "cs": ("Diara", "")}
 
 def due(t):
     f = t["freq"]
@@ -38,7 +38,7 @@ TASKS.sort(key=lambda t: (order_team.index(t["team"]), order_freq.index(t["freq"
 FREQ_LIST = ["Daily", "Weekly", "Fortnightly", "Monthly", "Adhoc"]
 TEAM_LIST = ["Ops", "Compliance", "Client Services"]
 DUE_LIST = ["Every weekday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "1st", "15th", "30th", "1st and 15th", "As needed"]
-PEOPLE = ["Michael", "Matt Henry", "Diara", "Matt Deane"]
+PEOPLE = ["Craig", "Matt Henry", "Diara", "Matt Deane"]
 
 wb = Workbook()
 ws = wb.active; ws.title = "Tasks"
